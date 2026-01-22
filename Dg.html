@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Universe | Главный узел управления</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0c;
+            --accent-purple: #8a2be2;
+            --accent-blue: #00d4ff;
+            --text-color: #e0e0e0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px;
+            background: rgba(138, 43, 226, 0.1);
+            border-bottom: 1px solid var(--accent-purple);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5em;
+            font-weight: bold;
+            letter-spacing: 5px;
+            background: linear-gradient(90deg, var(--accent-purple), var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .mascot-container {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        .mascot-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid var(--accent-purple);
+            box-shadow: 0 0 20px var(--accent-purple);
+        }
+
+        .main-hub {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            padding: 40px;
+            width: 100%;
+        }
+
+        .card {
+            background: #16161a;
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s, border-color 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-blue);
+        }
+
+        .aicraft-icon {
+            width: 100px;
+            height: 100px;
+            background-color: var(--accent-purple); /* Фиолетовая иконка */
+            margin: 0 auto 20px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: var(--accent-blue); /* Голубой текст */
+            font-size: 1.2em;
+            box-shadow: 0 0 15px rgba(138, 43, 226, 0.5);
+        }
+
+        .stats {
+            margin-top: 50px;
+            font-family: 'Courier New', monospace;
+            color: var(--accent-blue);
+            text-align: center;
+        }
+
+        .btn-control {
+            background: transparent;
+            border: 2px solid var(--accent-blue);
+            color: var(--accent-blue);
+            padding: 15px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+            text-transform: uppercase;
+        }
+
+        .btn-control:hover {
+            background: var(--accent-blue);
+            color: black;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 40px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">DU STUDIO</div>
+</header>
+
+<div class="mascot-container">
+    <img src="https://i.ibb.co/N2L65Ld/mascot.png" alt="Mascot" class="mascot-img">
+    <p>Система Digital OS: Статус Онлайн</p>
+</div>
+
+<div class="main-hub">
+    <div class="card">
+        <div class="aicraft-icon">AIcraft</div>
+        <h3>Проект AIcraft</h3>
+        <p>Продвинутые NPC, реалистичная физика и полная свобода созидания.</p>
+        <p><strong>Размер:</strong> 500 ГБ</p>
+        <p><em>Powered by Google & Mojang</em></p>
+        <button class="btn-control">Запустить силой мысли</button>
+    </div>
+
+    <div class="card">
+        <div style="font-size: 3em; margin-bottom: 20px;">🚀</div>
+        <h3>Digital Universe</h3>
+        <p>Управление 8 миллиардами ракет и 10 ключевыми планетами.</p>
+        <p>Вселенная расширена в 1,000,000 раз.</p>
+        <button class="btn-control">Открыть карту Лобби</button>
+    </div>
+
+    <div class="card">
+        <div style="font-size: 3em; margin-bottom: 20px;">🎮</div>
+        <h3>Digital-Real Tools</h3>
+        <p>Физический пульт управления для абсолютной безопасности.</p>
+        <p>Защита от случайных мамонтов на 100%.</p>
+        <button class="btn-control">Синхронизировать клавиши</button>
+    </div>
+</div>
+
+<div class="stats">
+    <p>> Свободная память: 1,000,000 ТБ ОЗУ</p>
+    <p>> Бюджет империи: $10^100$ GBP</p>
+    <p>> Тирания стерта: SUCCESS</p>
+</div>
+
+<footer>
+    &copy; 2026 DU Studio. Все права защищены силой мысли Архитектора.
+</footer>
+
+</body>
+</html>
